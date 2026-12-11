@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login – CareDesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+  <main class="auth-wrap">
+    <div class="card auth-card">
+      <a href="index.html" class="brand">🩺 CareDesk</a>
+      <h2>Login</h2>
+      <form id="loginForm" class="form" novalidate>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Password<input type="password" name="password" required></label>
+        <button class="btn btn-primary btn-block" type="submit">Login</button>
+        <p class="msg" id="loginMsg"></p>
+      </form>
+      <p class="small">New clinic? <a href="signup.html">Sign up</a></p>
+      <p class="small muted">Demo super admin: admin@codeaibc.local / Admin@123<br>Demo clinic: owner@demo.pk / Demo@1234</p>
+    </div>
+  </main>
+  <script src="js/db.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About – CareDesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">🩺 CareDesk</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="features.html">Features</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign up</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+  <main class="container section">
+    <h1>About CareDesk</h1>
+    <p class="lead">CareDesk is a multi-clinic appointment system inspired by modern health platforms like Marham. We help doctors, receptionists and patients organise visits quickly.</p>
+    <div class="cards">
+      <div class="card"><h3>Our mission</h3><p>Make clinic visits simple, fast and organised for everyone in Pakistan.</p></div>
+      <div class="card"><h3>Our promise</h3><p>Your clinic data stays private. Each business is isolated from others.</p></div>
+      <div class="card"><h3>Simple pricing</h3><p>One plan: PKR 6,000 per month, with online or bank transfer payments.</p></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><p>&copy; <span id="year"></span> CareDesk.</p></div>
+  </footer>
+  <script src="js/db.js"></script>
+  <script src="js/common.js"></script>
+  <script>CD.initPublic();</script>
+</body>
+</html>

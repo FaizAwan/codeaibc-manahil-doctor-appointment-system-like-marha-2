@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareDesk – Doctor Appointment System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">🩺 CareDesk</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign up</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">Built for clinics in Pakistan</span>
+          <h1>Smart appointment booking for your clinic</h1>
+          <p class="lead">Manage doctor timings, time slots, token numbers, patient records and reminders — all in one clean, mobile friendly system.</p>
+          <div class="hero-cta">
+            <a href="signup.html" class="btn btn-primary btn-lg">Start free trial</a>
+            <a href="features.html" class="btn btn-outline btn-lg">See features</a>
+          </div>
+          <p class="small muted">Only PKR 6,000 per month. Pay with JazzCash, EasyPaisa, card or bank transfer.</p>
+        </div>
+        <div class="hero-card">
+          <h3>Today's queue</h3>
+          <div class="queue-item"><span class="token">#1</span> Ahmed Khan <span class="badge badge-done">Done</span></div>
+          <div class="queue-item"><span class="token">#2</span> Sara Ali <span class="badge badge-wait">Waiting</span></div>
+          <div class="queue-item"><span class="token">#3</span> Bilal Hussain <span class="badge badge-wait">Waiting</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2 class="center">Why clinics choose CareDesk</h2>
+      <div class="cards">
+        <div class="card"><h3>📅 Doctor timings & slots</h3><p>Set working days and automatic time slots for every doctor.</p></div>
+        <div class="card"><h3>🎫 Token numbers</h3><p>Each day every doctor gets unique token numbers — never repeated.</p></div>
+        <div class="card"><h3>🔔 Reminders</h3><p>Show upcoming appointments and reminders on the dashboard.</p></div>
+        <div class="card"><h3>🔒 Private & safe</h3><p>Each clinic sees only its own data. Passwords are securely hashed.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> CareDesk. All rights reserved.</p>
+      <p class="small"><a href="contact.html">Contact</a> · <a href="about.html">About</a> · <a href="services.html">Services</a></p>
+    </div>
+  </footer>
+
+  <script src="js/db.js"></script>
+  <script src="js/common.js"></script>
+  <script>CD.initPublic();</script>
+</body>
+</html>

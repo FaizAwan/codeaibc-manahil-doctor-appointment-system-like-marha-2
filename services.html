@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services – CareDesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">🩺 CareDesk</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign up</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+  <main class="container section">
+    <h1>Services</h1>
+    <div class="cards">
+      <div class="card"><h3>Setup & onboarding</h3><p>We help you add doctors, timings and staff on day one.</p></div>
+      <div class="card"><h3>Staff training</h3><p>Short guides for receptionists and doctors.</p></div>
+      <div class="card"><h3>Support</h3><p>Send us a message from the Contact Us page and we reply quickly.</p></div>
+    </div>
+    <div class="pricing card">
+      <h2>Plan</h2>
+      <p class="price">PKR 6,000 <span>/ month</span></p>
+      <ul>
+        <li>Unlimited doctors and patients</li>
+        <li>Timings, slots, booking and tokens</li>
+        <li>Reminders and printable reports</li>
+      </ul>
+      <a href="signup.html" class="btn btn-primary">Sign up now</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><p>&copy; <span id="year"></span> CareDesk.</p></div>
+  </footer>
+  <script src="js/db.js"></script>
+  <script src="js/common.js"></script>
+  <script>CD.initPublic();</script>
+</body>
+</html>

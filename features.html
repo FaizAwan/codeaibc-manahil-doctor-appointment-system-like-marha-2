@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features – CareDesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">🩺 CareDesk</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html" class="active">Features</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign up</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+  <main class="container section">
+    <h1>Features</h1>
+    <div class="cards">
+      <div class="card"><h3>Doctor timings</h3><p>Add working days and hours for each doctor. Edit or remove anytime.</p></div>
+      <div class="card"><h3>Time slots</h3><p>Slots are created automatically from timings, so booking is easy.</p></div>
+      <div class="card"><h3>Appointment booking</h3><p>Book, edit, cancel and search appointments without reloading the page.</p></div>
+      <div class="card"><h3>Token numbers</h3><p>Unique token numbers per doctor, per day. Never repeated.</p></div>
+      <div class="card"><h3>Reminders</h3><p>See today's and upcoming reminders on the dashboard.</p></div>
+      <div class="card"><h3>Reports</h3><p>Dashboard totals and a printable report for any day.</p></div>
+      <div class="card"><h3>Role based access</h3><p>Doctor, receptionist and patient each see only their own screens.</p></div>
+      <div class="card"><h3>Multi-clinic SaaS</h3><p>Every clinic has its own private data and subscription.</p></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><p>&copy; <span id="year"></span> CareDesk.</p></div>
+  </footer>
+  <script src="js/db.js"></script>
+  <script src="js/common.js"></script>
+  <script>CD.initPublic();</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up – CareDesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+  <main class="auth-wrap">
+    <div class="card auth-card">
+      <a href="index.html" class="brand">🩺 CareDesk</a>
+      <h2>Create your clinic account</h2>
+      <p class="small muted">Plan: PKR 6,000 / month. Your 7-day trial starts with an unpaid status until you pay on the Billing page.</p>
+      <form id="signupForm" class="form" novalidate>
+        <label>Clinic / business name<input type="text" name="business" required></label>
+        <label>Your name (owner)<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Password (min 8 characters)<input type="password" name="password" minlength="8" required></label>
+        <button class="btn btn-primary btn-block" type="submit">Create account</button>
+        <p class="msg" id="signupMsg"></p>
+      </form>
+      <p class="small">Already have an account? <a href="login.html">Login</a></p>
+    </div>
+  </main>
+  <script src="js/db.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
